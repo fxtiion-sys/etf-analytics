@@ -1,7 +1,7 @@
 # ETF Analytics Report
 
-**Data:** 2021-11-15 to 2026-12-01, 1,228 trading days when the TSX, the NYSE and the Bank of Canada were all open.  
-**Generated:** 2026-12-02  
+**Data:** 2021-11-15 to 2026-12-03, 1,230 trading days when the TSX, the NYSE and the Bank of Canada were all open.  
+**Generated:** 2026-12-03  
 **Sharpe ratio risk-free rate (assumption):** 0.0% per year
 
 ## 1. Summary
@@ -12,9 +12,9 @@ Each ETF is measured in its own trading currency, with dividends included.
 |---|---:|---:|---:|---:|---:|
 | VFV (S&P 500, CAD) | 13.7% | 15.8% | -22.2% | 0.92 | 0.84 |
 | SPY (S&P 500, USD) | 11.0% | 17.6% | -24.5% | 0.70 | 1.00 |
-| XIU (TSX 60) | 12.8% | 13.4% | -16.4% | 1.00 | 0.59 |
-| XIC (TSX Composite) | 12.8% | 13.8% | -16.2% | 0.97 | 0.61 |
-| QQQ (Nasdaq 100, USD) | 11.7% | 24.0% | -35.1% | 0.60 | 1.29 |
+| XIU (TSX 60) | 13.1% | 13.4% | -16.4% | 1.02 | 0.59 |
+| XIC (TSX Composite) | 13.1% | 13.8% | -16.2% | 0.99 | 0.61 |
+| QQQ (Nasdaq 100, USD) | 11.8% | 24.0% | -35.1% | 0.60 | 1.29 |
 
 ![Cumulative return](cumulative_returns.png)
 
@@ -24,7 +24,7 @@ Each ETF is measured in its own trading currency, with dividends included.
 
 ## 2. VFV vs SPY
 
-SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rate (1.2517 to 1.4265, +14.0% over the period).
+SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rate (1.2517 to 1.4266, +14.0% over the period).
 
 |  | Annual return | Volatility | Max drawdown |
 |---|---:|---:|---:|
@@ -42,7 +42,7 @@ SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rat
 | 2023 | 23.2% | 23.2% | +0.02 |
 | 2024 | 35.2% | 35.9% | -0.64 |
 | 2025 | 12.2% | 12.1% | +0.05 |
-| 2026 YTD | 13.4% | 13.7% | -0.30 |
+| 2026 YTD | 13.5% | 13.7% | -0.25 |
 
 ![Tracking difference by year](tracking_difference.png)
 
@@ -54,6 +54,6 @@ Daily tracking error over the full period is 3.57% (annualized), against 8.58% w
 
 ## 4. Data notes
 
-Only days when both markets and the Bank of Canada were open are used (1,313 rows before alignment, 1,228 after). Closed in Canada only: 27 days. Closed in the US only: 28 days. Closed in both: 19 days. Both markets open but no Bank of Canada rate: 10 days.
+Only days when both markets and the Bank of Canada were open are used (1,315 rows before alignment, 1,230 after). Closed in Canada only: 27 days. Closed in the US only: 28 days. Closed in both: 19 days. Both markets open but no Bank of Canada rate: 10 days.
 
 All data checks passed: no missing columns, duplicate or weekend dates, or zero or negative prices; no daily move above 15% (5% for USD/CAD); no price unchanged for 5 days in a row; no gap over 7 calendar days; and the two USD/CAD sources within 3% of each other.
