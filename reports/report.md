@@ -1,7 +1,7 @@
 # ETF Analytics Report
 
-**Data:** 2021-11-15 to 2026-12-14, 1,237 trading days when the TSX, the NYSE and the Bank of Canada were all open.  
-**Generated:** 2026-12-15  
+**Data:** 2021-11-15 to 2026-12-15, 1,238 trading days when the TSX, the NYSE and the Bank of Canada were all open.  
+**Generated:** 2026-12-16  
 **Sharpe ratio risk-free rate (assumption):** 0.0% per year
 
 ## 1. Summary
@@ -10,11 +10,11 @@ Each ETF is measured in its own trading currency, with dividends included.
 
 | ETF | Annual return | Volatility | Max drawdown | Sharpe | Beta vs SPY |
 |---|---:|---:|---:|---:|---:|
-| VFV (S&P 500, CAD) | 12.5% | 15.8% | -22.2% | 0.85 | 0.84 |
-| SPY (S&P 500, USD) | 9.6% | 17.7% | -24.5% | 0.63 | 1.00 |
-| XIU (TSX 60) | 12.3% | 13.4% | -16.4% | 0.97 | 0.59 |
+| VFV (S&P 500, CAD) | 12.4% | 15.8% | -22.2% | 0.85 | 0.84 |
+| SPY (S&P 500, USD) | 9.6% | 17.7% | -24.5% | 0.62 | 1.00 |
+| XIU (TSX 60) | 12.3% | 13.4% | -16.4% | 0.96 | 0.59 |
 | XIC (TSX Composite) | 12.3% | 13.8% | -16.2% | 0.94 | 0.61 |
-| QQQ (Nasdaq 100, USD) | 10.4% | 24.0% | -35.1% | 0.55 | 1.29 |
+| QQQ (Nasdaq 100, USD) | 10.5% | 24.0% | -35.1% | 0.55 | 1.29 |
 
 ![Cumulative return](cumulative_returns.png)
 
@@ -24,11 +24,11 @@ Each ETF is measured in its own trading currency, with dividends included.
 
 ## 2. VFV vs SPY
 
-SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rate (1.2517 to 1.4428, +15.3% over the period).
+SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rate (1.2517 to 1.4412, +15.1% over the period).
 
 |  | Annual return | Volatility | Max drawdown |
 |---|---:|---:|---:|
-| VFV (S&P 500, CAD) | 12.5% | 15.8% | -22.2% |
+| VFV (S&P 500, CAD) | 12.4% | 15.8% | -22.2% |
 | SPY converted to CAD | 12.7% | 17.0% | -22.2% |
 | SPY (S&P 500, USD) | 9.6% | 17.7% | -24.5% |
 
@@ -42,7 +42,7 @@ SPY is converted to Canadian dollars with the Bank of Canada's daily USD/CAD rat
 | 2023 | 23.2% | 23.2% | +0.02 |
 | 2024 | 35.2% | 35.9% | -0.64 |
 | 2025 | 12.2% | 12.1% | +0.05 |
-| 2026 YTD | 8.2% | 8.5% | -0.31 |
+| 2026 YTD | 7.8% | 8.1% | -0.34 |
 
 ![Tracking difference by year](tracking_difference.png)
 
@@ -54,6 +54,6 @@ Daily tracking error over the full period is 3.56% (annualized), against 8.58% w
 
 ## 4. Data notes
 
-Only days when both markets and the Bank of Canada were open are used (1,322 rows before alignment, 1,237 after). Closed in Canada only: 27 days. Closed in the US only: 28 days. Closed in both: 19 days. Both markets open but no Bank of Canada rate: 10 days.
+Only days when both markets and the Bank of Canada were open are used (1,323 rows before alignment, 1,238 after). Closed in Canada only: 27 days. Closed in the US only: 28 days. Closed in both: 19 days. Both markets open but no Bank of Canada rate: 10 days.
 
 All data checks passed: no missing columns, duplicate or weekend dates, or zero or negative prices; no daily move above 15% (5% for USD/CAD); no price unchanged for 5 days in a row; no gap over 7 calendar days; and the two USD/CAD sources within 3% of each other.
